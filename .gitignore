@@ -1,0 +1,25 @@
+# Build outputs
+target/
+*.class
+*.war
+*.ear
+
+# Local database credentials (copy db.properties.example to db.properties)
+db.properties
+
+# Temporary test & scratch artifacts
+scratch/
+*_cookies.txt
+*.log
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS generated files
+.DS_Store
+Thumbs.db
